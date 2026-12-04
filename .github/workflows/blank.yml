@@ -279,7 +279,7 @@ jobs:
           }
 
           Write-Host "Workspace ID:"
-          Write-Host "47df48d9-980e-4df7-96c2-2c07a5475732"
+          Write-Host "2d38becc-024a-4563-8f3c-34a31983b67e"
 
           Write-Host ""
           Write-Host "Fabric Connection ID:"
